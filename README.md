@@ -13,11 +13,21 @@ Control and mechatronics engineer working on **simulation, testing and autonomy 
 
 ## How my projects connect
 
+Simulate first, test automatically, then run on real hardware. The simulator also produces synthetic data for perception.
+
 ```mermaid
 flowchart LR
-  S["Simulate<br/>Simulink · Unreal · Crazyflie sim"] --> T["Test automatically<br/>fault injection, unit tests"] --> H["Run on real hardware<br/>drones · robot arm"]
-  S --> D["Synthetic data<br/>to train perception"]
+  S[Simulate] --> T[Test automatically] --> H[Run on hardware]
+  S --> D[Synthetic data] --> P[Train perception]
 ```
+
+| Project | Role in the chain |
+|---|---|
+| Work at IAV (matlab-ue5_interface) | **Simulate:** Simulink + Unreal Engine 5 co-simulation with vision in the loop (rover NMPC, drone PID); offline route planner (OMPL + OctoMap) |
+| mobile-robotics-hackathon-crazyflie | **Simulate → test → hardware:** own simulator, safety supervisor, 16 automatic fault-injection scenarios; the same code runs in sim or on real drones |
+| SO-101 | **Test → hardware:** mock bus so tests run without hardware; limits measured on the real arm |
+| hybrid_data_sets | **Synthetic data:** virtual Unreal drones on real images, with boxes, masks and keypoints to train detection networks |
+| robo.innovate | **Perception:** brick classifier (mine); Franka arm stack and factory simulation (team) |
 
 ## Featured projects
 
