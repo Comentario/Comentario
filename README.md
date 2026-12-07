@@ -11,16 +11,6 @@ Control and mechatronics engineer focused on **simulation-based and automated te
 - 💬 Spanish (native) · English (C1) · German (B2)
 - 📫 [LinkedIn](https://www.linkedin.com/in/daniel-alipazaga-lazo/) · alipazaga.daniel@gmail.com
 
-## How my projects connect
-
-The thread through my work: build a simulation, test against it automatically, then check on real hardware.
-
-```mermaid
-flowchart LR
-  S[Simulate] --> T[Test automatically] --> H[Run on hardware]
-  S --> D[Detection datasets]
-```
-
 ## Featured projects
 
 | Preview | Project |
