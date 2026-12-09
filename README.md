@@ -2,7 +2,7 @@
 
 Control and mechatronics engineer focused on **simulation-based and automated testing of robots** (UAV/UGV, ROS 2, vision in the loop).
 
-- 💼 Working Student, Unmanned Systems at **IAV GmbH** (since 10/2025): UAV–UGV closed-loop simulation in Simulink (PID, NMPC), Simulink–Unreal Engine 5 co-simulation for vision-in-the-loop testing, offline route planning and synthetic datasets for detection
+- 💼 Working Student, Unmanned Systems at **IAV GmbH** (10/2025 - 30/09/26): UAV–UGV closed-loop simulation in Simulink (PID, NMPC), Simulink–Unreal Engine 5 co-simulation for vision-in-the-loop testing, offline route planning and synthetic datasets for detection
 - 🔭 Hackathons in 2026: robo.innovate (TUM) and Mobile Robotics (TU Dresden), with ROS 2 and Crazyflie drones
 - 🎓 M.Sc. Technical Cybernetics & Systems Theory, TU Ilmenau (grade 1.43, German scale); thesis on output-feedback model reference adaptive control
 - 🛠 Python · C/C++ · ROS 2 · MATLAB/Simulink · Unreal Engine 5 · OpenCV · Git · pytest — familiar with Gazebo and Isaac Sim
